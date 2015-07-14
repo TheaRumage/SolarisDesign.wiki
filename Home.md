@@ -4,31 +4,28 @@ To protect and grow your planet into the ultimate solar entity. Each game play i
 
 #**Gameplay Mechanics**#
 The planet pulls in different objects with the speed matching its size. As the circumference of the plant and surrounding moons gets bigger, the attraction grows. When the planet reaches two thirds of the screen, the screen enlarges shrinking the planet and company, while keeping the same sped up gravitational pull. Objects like astroids and astronauts should be flicked away with a finger. Spaceships should be guided into gravitation pull with a finger and are later pushed away after one rotation.  
-Power ups occur with gained points. After 100 points, users can use a power up. Coin collection is random but in general smaller tasks and object give smaller coin values. There are also random gems that float by. Gems allow for the user to immediately use their power up, unlock new planets, and destroy an incoming space ship.   
+Power ups occur with gained elements. After 100 element points, users can use a power up. Element collection is random but generally smaller element object give smaller element values. There are also random gems that float by. Gems allow for the user to immediately use their power up, unlock new planets, and destroy an incoming space ship.   
 #**Level Design**#
 Each game play has basic elements, which slowly become harder and harder. 
 #**Technical** 
 ##Controls 
-Touch, flick, and drag elements. Push button for power up. 
+* Touch and flick away asteroids
+* Drag spaceships around the planet
+* Push button for power ups 
 ##Scenes#
+
 ##Classes/CCBs#
 #**MVP Milestones**#
 ### Level Design
-
-
-Levels should be focused around a single puzzle that either introduces a new mechanic, tests the players recall of an old mechanic, or combines mechanics to create a more challenging experience.
-
-Since the controls rely on swipes and not a joystick like normal platformers, levels should be laid out horizontally. Levels should not force a player to backtrack. It is best to design levels so the player can flow through them without having to repeatedly stop.
-
-
+The main gameplay screen 
 ## Technical
 ### Scenes
-* Main 
-* Gameplay
-*
+* Start screen
+* Gameplay screen
 
 Possible Extras
-* Menu
+* Menu for unlocking planets, points/high scores, and purchasing diamonds
+
 
 ### Controls/Input
 * Swipe based controls
@@ -44,13 +41,10 @@ Possible Extras
   * Level Select
   * Gameplay
 * Nodes/Sprites
-  * Entity (abstract superclass)
-    * Player
-    * Enemy
-  * WorldObject (abstract superclass)
-    * Bacon
-    * Keys
-    * Gates
+  * Asteroids
+  * Planet
+  * Spaceships
+  * Power-up elements 
 
 
 ## MVP Milestones
