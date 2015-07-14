@@ -23,9 +23,12 @@ Since the controls rely on swipes and not a joystick like normal platformers, le
 
 ## Technical
 ### Scenes
-* Main Menu (needs continue button to avoid level select when possible)
-* Level Select
+* Main 
 * Gameplay
+*
+
+Possible Extras
+* Menu
 
 ### Controls/Input
 * Swipe based controls
@@ -51,19 +54,12 @@ Since the controls rely on swipes and not a joystick like normal platformers, le
 
 
 ## MVP Milestones
-### Week 1 (7/7 - 7/11/2014)
-* Implement platformer physics
-  * Add gravity to all entities/objects
-  * Entity movement
-    * Jump
-    * Climbing
-    * Resolve player/enemy death
-* Control scheme for player
-
+]
 ### Week 2 (7/14 - 7/18/2014) - _finishing a playable build_
-* Implement keys and gates
-* Rewind implementation -- get started on this ASAP!!
-  * Start implementing objects immune to rewind
+* Start screen implemented
+* Basic gameplay 
+   * Astroids can be ficked away
+
 
 ### Week 3 (7/21 - 7/25/2014)
 * Finish and polish rewind implementation
