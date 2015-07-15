@@ -37,30 +37,35 @@ Possible Extras
 
 
 ## MVP Milestones
-]
-### Week 2 (7/14 - 7/18/2014) - _finishing a playable build_
-* Start screen implemented
-* Basic gameplay 
-   * Astroids can be ficked away
-* Stars disappear with lives
-* Restart button
-* Collision physics successful 
-  * Final exposion
+### Week 3
+* (Completed) Basic Core Mechanic
 
-### Week 3 (7/21 - 7/25/2014)
-* Spaceships successfully go around planet
-* Elements are collected
-* Highscore possibility
-* Power up bar
-* Clean animations
+### Week 4 (Reboot Game)
+* Pseudo Code To Discuss in Technical 1:1
+* Core Mechanic 
+* Basic Gameplay / Physics
 
+### Week 5
+* Scoring / Lives
+* Game Testing Feedback
+* Refine Mechanic / Physics
+* Mechanic Expansion Review
+ * Orbit Mechanic
+* Increasing Difficulty
 
-### Week 4 (7/28 - 8/1/2014) - _finishing core gameplay_
-* Menu screen (?)
- * Possibility to unlock and add more planets with time
+### Week 6
+* Menu Screen
+* Cherry Pick Assets
+* Add Basic SFX
+* End Screen
+* GameFeedback Group Testing
 
-### Week 5 (8/4 - 8/8/2014)
-* 
+### Week 7
+* Polish
+ * Explosions
+ * Particles
 
-### Week 6 (8/11 - 8/15/2014) - _finishing the polish_
-* 
+### Week 8
+* Tidy Up Loose Ends
+* Screen Shots / Writeup Descriptions
+* Ship it
