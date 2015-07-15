@@ -49,10 +49,15 @@ Possible Extras
 
 ### Week 3 (7/21 - 7/25/2014)
 * Spaceships successfully go around planet
+* Elements are collected
+* Highscore possibility
+* Power up bar
+* Clean animations
 
 
 ### Week 4 (7/28 - 8/1/2014) - _finishing core gameplay_
 * Menu screen (?)
+ * Possibility to unlock and add more planets with time
 
 ### Week 5 (8/4 - 8/8/2014)
 * 
