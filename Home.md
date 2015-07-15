@@ -7,11 +7,7 @@ The planet pulls in different objects with the speed matching its size. As the c
 Power ups occur with gained elements. After 100 element points, users can use a power up. Element collection is random but generally smaller element object give smaller element values. There are also random gems that float by. Gems allow for the user to immediately use their power up, unlock new planets, and destroy an incoming space ship.   
 #**Level Design**#
 Each game play has basic repetitive movements, which slowly become harder and harder. Regardless of speed, the movements and fluid and easy to preform with one hand, such as typing and swiping. Movements can be lose and in a general direciton.
-#**Technical** 
-##Controls 
-* Touch and flick away asteroids
-* Drag spaceships around/into the rotation of the planet
-* Push button for power ups 
+
 ##Scenes#
 
 ##Classes/CCBs#
@@ -28,12 +24,9 @@ Possible Extras
 
 
 ### Controls/Input
-* Swipe based controls
-  * Swipe left/right to move left/right
-  * Swipe up to jump
-  * Tap to cancel movement
-  * When near ladder, swipe up/down to climb
-  * Tap and hold to rewind time
+* Touch and flick away asteroids
+* Drag spaceships around/into the rotation of the planet
+* Push button for power ups 
 
 ### Classes/CCBs
 * Scenes
